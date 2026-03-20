@@ -1,0 +1,17 @@
+package com.codehows.taelimbe.qna.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+public class QnaRequest {
+    @NotBlank(message = "제목은 필수 입력 값입니다.")
+    private String title;
+
+    @NotBlank(message = "질문 내용은 필수 입력 값입니다.")
+    private String questionText;
+}
